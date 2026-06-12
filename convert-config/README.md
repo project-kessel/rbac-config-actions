@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       - name: Converting JSON config to ConfigMaps
-        uses: RedHatInsights/rbac-config-actions/convert-config@main
+        uses: project-kessel/rbac-config-actions/convert-config@main
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch_name: <BRANCH_NAME> # optional - defaults to `main`

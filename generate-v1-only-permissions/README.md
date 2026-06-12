@@ -10,7 +10,7 @@ You can install this utility directly using `go install`:
 
 ```bash
 # Install from the repository
-go install github.com/RedHatInsights/rbac-config-actions/generate-v1-only-permissions/cmd/generate-v1-only-permissions@latest
+go install github.com/project-kessel/rbac-config-actions/generate-v1-only-permissions/cmd/generate-v1-only-permissions@latest
 
 # Or install locally after cloning the repository
 cd generate-v1-only-permissions
@@ -55,7 +55,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4.1.7
       - name: Run Generate V1-Only Permissions Data for stage
-        uses: RedHatInsights/rbac-config-actions/generate-v1-only-permissions@main
+        uses: project-kessel/rbac-config-actions/generate-v1-only-permissions@main
         with:
           ksl: /ksl/project/files/path/ # required
           rbac_permissions: /json/source/files/path/ # required

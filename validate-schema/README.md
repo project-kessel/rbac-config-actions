@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Generate & validate schema
-        uses: RedHatInsights/rbac-config-actions/validate-schema@main
+        uses: project-kessel/rbac-config-actions/validate-schema@main
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 ```

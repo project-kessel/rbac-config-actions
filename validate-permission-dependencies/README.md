@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       - name: Validate Permissions' Dependencies
-        uses: RedHatInsights/rbac-config-actions/validate-permission-dependencies@main
+        uses: project-kessel/rbac-config-actions/validate-permission-dependencies@main
         with:
           permissions_path_pattern: 'configs/**/*/permissions/*.json'
 ```
